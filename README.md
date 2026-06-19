@@ -72,6 +72,7 @@ Si organizas una charla, evento o workshop, estare encantado de participar.
 
 - Modalidades: Presencial, Virtual, Workshops
 - Contacto: danielrosasmialma@gmail.com
+- Sitio de Speaker: https://danielrosasmialma.net/speaker.html
 
 ---
 
