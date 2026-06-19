@@ -1,6 +1,6 @@
 <h1 align="center">Daniel Rosas</h1>
 <p align="center">
-  Desarrollador .NET | Speaker | Demos practicos para la comunidad
+  Desarrollador .NET | Speaker | devnetdaniel
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 Soy Daniel Rosas Mialma, desarrollador .NET con 7 anos de experiencia construyendo aplicaciones web y APIs.
 
 Me apasiona investigar las novedades del ecosistema .NET y aplicarlas de forma practica en proyectos reales.
-Disfruto compartir ese aprendizaje con la comunidad porque creo que ensenar es la mejor forma de consolidar el conocimiento.
+Disfruto compartir ese aprendizaje con la comunidad porque creo que enseñar es la mejor forma de consolidar el conocimiento.
 
 ---
 
@@ -46,23 +46,20 @@ Disfruto compartir ese aprendizaje con la comunidad porque creo que ensenar es l
 
 ---
 
-## Temas que comparto como Speaker
+## Extension gratuita en Visual Studio
 
-- .NET y C#
-- Blazor (.NET 9 y .NET 10)
-- Azure y observabilidad (OpenTelemetry)
-- IA aplicada: LLM, Vision y RAG
-- MCP y flujos con GitHub Copilot
+- Auto Property Generator (Visual Studio Marketplace)
+  https://marketplace.visualstudio.com/items?itemName=DevNetDaniel.AutoPropertyGenerator
 
 ---
 
-## Objetivo profesional
+## Temas que comparto como Speaker
 
-Actualmente busco colaborar con empresas y comunidades de America Latina para aportar en:
-
-- Arquitectura de software
-- Liderazgo tecnico
-- Innovacion con tecnologias .NET
+- .NET y C#
+- Blazor (.NET 10)
+- Azure y observabilidad (OpenTelemetry)
+- IA aplicada: LLM, Vision y RAG
+- MCP y flujos con GitHub Copilot
 
 ---
 
