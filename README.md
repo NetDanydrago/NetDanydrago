@@ -14,7 +14,7 @@
 
 ## Sobre mi
 
-Soy Daniel Rosas Mialma, desarrollador .NET con 7 anos de experiencia construyendo aplicaciones web y APIs.
+Soy Daniel Rosas Mialma, desarrollador .NET con 7 años de experiencia construyendo aplicaciones web y APIs.
 
 Me apasiona investigar las novedades del ecosistema .NET y aplicarlas de forma practica en proyectos reales.
 Disfruto compartir ese aprendizaje con la comunidad porque creo que enseñar es la mejor forma de consolidar el conocimiento.
